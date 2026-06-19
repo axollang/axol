@@ -1,5 +1,6 @@
-# ElephantLang
+# axollang
 
-Has extension for files `.ele`
+Has extension for files `.axo`
 
-It is a simple programming language for replacing bash scripts for automating tasks.
+<img width="400" alt="axollang" src="https://github.com/user-attachments/assets/3af690df-9922-4d08-9eda-82c51d14273c" />
+
